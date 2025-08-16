@@ -1,0 +1,12 @@
+# Python venv + caches
+.venv/
+__pycache__/
+*.pyc
+
+# Build outputs
+build/
+reports/
+
+# Editor/OS junk
+.vscode/
+.DS_Store
