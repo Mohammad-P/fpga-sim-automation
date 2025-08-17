@@ -1,0 +1,28 @@
+# config/sim.yaml
+simulator:
+  tool: iverilog
+  runner: vvp
+  top: tb_memory_4x64
+  out_exe: build/sim.out
+  include_dirs: []
+  defines: []
+  timescale: "1ns/1ps"
+  extra_compile_args: []
+  extra_run_args: []
+
+paths:
+  rtl:
+    - src/memory_4x64.v
+  tb:
+    - src/tb_memory_4x64.v
+  reports_dir: reports
+
+parsing:
+  pass_prefix: "PASS:"
+  error_prefix: "ERROR:"
+  vcd_path: "build/dump.vcd"
+
+matrix:
+  - name: default
+    plusargs: []
+    env: {}
